@@ -4,7 +4,7 @@ Casos de Uso, Laboratorios y Casos de Estudio en el Curso de Métodos Numéricos
 
 En el mundo actual, donde la tecnología y los datos juegan un papel crucial en la toma de decisiones, los métodos numéricos y el uso de herramientas como Jupyter Notebooks con Python se han convertido en habilidades esenciales para cualquier ingeniero, independientemente de su especialidad. La capacidad de resolver problemas complejos mediante el análisis numérico y la programación no solo mejora la eficiencia en el trabajo, sino que también permite a los ingenieros innovar y adaptarse a un entorno en constante cambio.
 
-Al aplicar métodos numéricos a áreas como finanzas, microeconomía y macroeconomía, los estudiantes de ingeniería adquieren un conjunto de habilidades que les permite destacarse en el mercado laboral. Estos laboratorios y casos de estudio preparan a los futuros profesionales para enfrentar desafíos complejos y tomar decisiones informadas en un entorno empresarial en constante evolución. Al integrar conocimientos técnicos y empresariales, los estudiantes se convierten en profesionales valiosos y adaptables, capaces de contribuir al éxito de cualquier organización.
+> Al aplicar métodos numéricos a áreas como finanzas, microeconomía y macroeconomía, los estudiantes de ingeniería adquieren un conjunto de habilidades que les permite destacarse en el mercado laboral. Estos laboratorios y casos de estudio preparan a los futuros profesionales para enfrentar desafíos complejos y tomar decisiones informadas en un entorno empresarial en constante evolución. Al integrar conocimientos técnicos y empresariales, los estudiantes se convierten en profesionales valiosos y adaptables, capaces de contribuir al éxito de cualquier organización.
 
 ## ¿Por qué deberían interesarle los métodos numéricos a los ingenieros?
 
@@ -18,7 +18,7 @@ Los métodos numéricos y el uso de Jupyter Notebooks con Python son herramienta
 
 ## Ingeniería de Sistemas de Información Gerencial
 
-En la ingeniería de sistemas de información gerencial, los estudiantes se enfrentan a desafíos que van más allá de la simple gestión de datos. Al integrar métodos numéricos con conceptos de finanzas, microeconomía y macroeconomía, los futuros profesionales adquieren habilidades valiosas para tomar decisiones informadas y mejorar la eficiencia empresarial. Desde el análisis de datos de ventas hasta la optimización de recursos y el modelado de escenarios económicos, estos laboratorios preparan a los estudiantes para enfrentar los desafíos del mundo real y destacarse en un mercado laboral competitivo.
+> En la ingeniería de sistemas de información gerencial, los estudiantes se enfrentan a desafíos que van más allá de la simple gestión de datos. Al integrar métodos numéricos con conceptos de finanzas, microeconomía y macroeconomía, los futuros profesionales adquieren habilidades valiosas para tomar decisiones informadas y mejorar la eficiencia empresarial. Desde el análisis de datos de ventas hasta la optimización de recursos y el modelado de escenarios económicos, estos laboratorios preparan a los estudiantes para enfrentar los desafíos del mundo real y destacarse en un mercado laboral competitivo.
 
 **L1 - Teoría del error**
 
@@ -96,7 +96,7 @@ Durante el laboratorio, los estudiantes también explorarán cómo utilizar esto
 
 ## Ingeniería de Sistemas y Computación
 
-La ingeniería de sistemas y computación se enfrenta a una demanda cada vez mayor de profesionales que puedan integrar habilidades técnicas con conocimientos empresariales. Estos laboratorios combinan métodos numéricos avanzados con aplicaciones en áreas como finanzas, microeconomía y macroeconomía. Al simular redes, desarrollar algoritmos para resolver problemas complejos y analizar datos masivos, los estudiantes adquieren un conjunto de habilidades que les permite adaptarse a una amplia gama de desafíos en el campo de la tecnología. Esta combinación de conocimientos técnicos y empresariales los convierte en profesionales altamente cotizados en la industria.
+> La ingeniería de sistemas y computación se enfrenta a una demanda cada vez mayor de profesionales que puedan integrar habilidades técnicas con conocimientos empresariales. Estos laboratorios combinan métodos numéricos avanzados con aplicaciones en áreas como finanzas, microeconomía y macroeconomía. Al simular redes, desarrollar algoritmos para resolver problemas complejos y analizar datos masivos, los estudiantes adquieren un conjunto de habilidades que les permite adaptarse a una amplia gama de desafíos en el campo de la tecnología. Esta combinación de conocimientos técnicos y empresariales los convierte en profesionales altamente cotizados en la industria.
 
 **L1 - Teoría del error**
 
@@ -174,7 +174,7 @@ A medida que avanzan en el laboratorio, los estudiantes implementarán modelos d
 
 ## Ingeniería de Software
 
-La ingeniería de software ha evolucionado más allá del simple desarrollo de aplicaciones. Hoy en día, los ingenieros de software deben ser capaces de integrar métodos numéricos avanzados con conocimientos empresariales para crear soluciones innovadoras. Estos laboratorios permiten a los estudiantes desarrollar software para simulaciones científicas, implementar modelos de machine learning y crear herramientas de visualización de datos, todo ello aplicado a contextos financieros, microeconómicos y macroeconómicos. Al adquirir estas habilidades, los estudiantes se convierten en profesionales versátiles y valiosos, capaces de contribuir al éxito de cualquier organización.
+> La ingeniería de software ha evolucionado más allá del simple desarrollo de aplicaciones. Hoy en día, los ingenieros de software deben ser capaces de integrar métodos numéricos avanzados con conocimientos empresariales para crear soluciones innovadoras. Estos laboratorios permiten a los estudiantes desarrollar software para simulaciones científicas, implementar modelos de machine learning y crear herramientas de visualización de datos, todo ello aplicado a contextos financieros, microeconómicos y macroeconómicos. Al adquirir estas habilidades, los estudiantes se convierten en profesionales versátiles y valiosos, capaces de contribuir al éxito de cualquier organización.
 
 **L1 - Teoría del error**
 
@@ -252,7 +252,7 @@ Además, los estudiantes aprenderán a integrar sus visualizaciones en aplicacio
 
 ## Ingeniería Industrial
 
-La ingeniería industrial se enfrenta a un panorama en constante cambio, donde la optimización de procesos y la toma de decisiones basada en datos son fundamentales. Estos laboratorios combinan métodos numéricos con conceptos de finanzas, microeconomía y macroeconomía para preparar a los estudiantes para este desafío. Al optimizar procesos de producción, analizar la cadena de suministro y evaluar el impacto de políticas económicas, los estudiantes desarrollan habilidades que les permiten mejorar la eficiencia operativa y adaptarse a las demandas cambiantes del mercado. Esta combinación de conocimientos técnicos y empresariales convierte a los ingenieros industriales en profesionales indispensables en cualquier organización.
+> La ingeniería industrial se enfrenta a un panorama en constante cambio, donde la optimización de procesos y la toma de decisiones basada en datos son fundamentales. Estos laboratorios combinan métodos numéricos con conceptos de finanzas, microeconomía y macroeconomía para preparar a los estudiantes para este desafío. Al optimizar procesos de producción, analizar la cadena de suministro y evaluar el impacto de políticas económicas, los estudiantes desarrollan habilidades que les permiten mejorar la eficiencia operativa y adaptarse a las demandas cambiantes del mercado. Esta combinación de conocimientos técnicos y empresariales convierte a los ingenieros industriales en profesionales indispensables en cualquier organización.
 
 **L1 - Teoría del error**
 
