@@ -20,3 +20,22 @@ Este Wiki está organizado en secciones que abarcan los siguientes temas:
 
 Invitamos a todos los estudiantes a contribuir a este Wiki. Pueden agregar recursos, compartir experiencias y documentar sus aprendizajes. La colaboración es clave para el éxito de este curso, y su participación enriquecerá la experiencia de aprendizaje para todos.
 Esperamos que este Wiki se convierta en una herramienta valiosa para su desarrollo académico y profesional, fomentando un ambiente de aprendizaje colaborativo y dinámico. ¡Comencemos juntos este emocionante viaje en el mundo de los Sistemas Colaborativos y los Métodos Numéricos!
+
+## Documentos
+
+### Cálculo Diferencial
+### Cálculo Integral
+### Cálculo Multivariable
+### Git
+### GitHub
+### Jupyter Notebooks
+### Linux
+### LLM
+### Matemática Discreta
+### Matemáticas
+### `NumMethx64`
+### Python
+### Scrum
+### `SISCOx256`
+### `TICx50`
+### Álgebra Linear
