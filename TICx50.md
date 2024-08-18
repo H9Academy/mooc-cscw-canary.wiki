@@ -1,0 +1,1 @@
+# Tecnología de Información y Comunicaciones (`TICx50`)
