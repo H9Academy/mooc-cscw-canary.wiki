@@ -14,29 +14,49 @@ En el mundo actual, donde la tecnología y los datos juegan un papel crucial en 
 
 Los métodos numéricos y el uso de Jupyter Notebooks con Python son herramientas poderosas que pueden transformar la forma en que los ingenieros abordan problemas y toman decisiones. Al adquirir estas habilidades, los ingenieros no solo se vuelven más competentes en su campo, sino que también se preparan para enfrentar los desafíos del futuro en un mundo cada vez más tecnológico y basado en datos. La inversión en el aprendizaje de estas herramientas es, sin duda, un paso hacia el éxito profesional en cualquier disciplina de la ingeniería.
 
-
 ## Ingeniería de Sistemas de Información Gerencial
 
-**Casos de Uso**:
+### Análisis de datos de ventas para identificar tendencias y patrones de comportamiento del consumidor
 
-- Análisis de datos de ventas para identificar tendencias y patrones de comportamiento del consumidor.
-- Optimización de recursos en proyectos mediante técnicas de programación lineal.
-- Modelado de escenarios económicos para la toma de decisiones estratégicas en la gestión empresarial.
+**DESCRIPCIÓN**
 
-Ejemplos de Laboratorio/Caso de Estudio:
+El análisis de datos de ventas es fundamental para las empresas que buscan comprender el comportamiento del consumidor y optimizar sus estrategias de marketing. Al recopilar y analizar datos históricos de ventas, las organizaciones pueden identificar patrones estacionales, tendencias de compra y preferencias de los consumidores. Por ejemplo, un minorista puede descubrir que sus ventas aumentan significativamente durante las festividades, lo que les permite planificar mejor el inventario y las campañas de marketing. Además, la segmentación de datos de ventas en función de variables demográficas y geográficas puede proporcionar información valiosa sobre qué segmentos de clientes son más rentables y cuáles requieren atención adicional.
 
-- **Análisis de Datos de Ventas**:
-  - **Descripción**: Utilizar un conjunto de datos de ventas de una empresa para realizar un análisis de tendencias. Los estudiantes aplicarán técnicas de regresión lineal y visualización de datos para identificar patrones estacionales.
-  - **Objetivo**: Predecir las ventas futuras y ayudar en la planificación de inventarios.
-  - **Herramientas**: Python, Pandas, Matplotlib.
-- **Optimización de Recursos**:
-  - **Descripción**: Desarrollar un modelo de programación lineal para optimizar la asignación de recursos en un proyecto. Se utilizarán datos reales de un proyecto empresarial.
-  - **Objetivo**: Maximizar la eficiencia del uso de recursos y minimizar costos.
-  - **Herramientas**: Python, SciPy, Jupyter Notebooks.
-- **Modelado de Escenarios Económicos**:
-  - **Descripción**: Crear un modelo que simule el impacto de variables macroeconómicas en la rentabilidad de una empresa. Los estudiantes analizarán cómo cambios en tasas de interés y políticas fiscales afectan el rendimiento.
-  - **Objetivo**: Proporcionar recomendaciones basadas en simulaciones.
-  - **Herramientas**: Python, NumPy, Matplotlib.
+Para llevar a cabo un análisis efectivo, las empresas deben utilizar herramientas analíticas avanzadas que les permitan procesar grandes volúmenes de datos. Esto incluye la implementación de técnicas de análisis predictivo que utilizan datos históricos para proyectar tendencias futuras. Por ejemplo, al analizar el comportamiento de compra de los clientes, una empresa puede utilizar algoritmos de aprendizaje automático para predecir qué productos serán más populares en el futuro, permitiendo así una mejor planificación de la producción y el marketing. Este enfoque no solo mejora la eficiencia operativa, sino que también aumenta la satisfacción del cliente al ofrecer productos en el momento adecuado.
+
+**LABORATORIO**
+
+El laboratorio de análisis de datos de ventas se centra en la recopilación, procesamiento y análisis de datos históricos de ventas. Los estudiantes utilizarán un conjunto de datos real, que puede incluir información sobre productos, precios, fechas de venta y características del cliente. El objetivo es identificar tendencias y patrones que puedan ayudar a la empresa a tomar decisiones informadas. Durante el laboratorio, los estudiantes aprenderán a utilizar bibliotecas de Python como Pandas para manipular datos, así como Matplotlib y Seaborn para crear visualizaciones que resalten hallazgos importantes, como picos de ventas en ciertas temporadas o la correlación entre promociones y aumento de ventas.
+
+Además, los estudiantes realizarán un análisis predictivo utilizando técnicas de regresión para proyectar ventas futuras basadas en datos históricos. Este enfoque no solo les permitirá comprender cómo se comportan las ventas en diferentes contextos, sino que también les enseñará a comunicar sus hallazgos a través de informes claros y visuales. Al final del laboratorio, los estudiantes presentarán sus resultados y recomendaciones sobre cómo la empresa puede optimizar su estrategia de ventas y marketing, basándose en los patrones identificados en los datos analizados.
+
+### Optimización de recursos en proyectos mediante técnicas de programación lineal
+
+**DESCRIPCIÓN**
+
+La optimización de recursos es un aspecto crítico en la gestión de proyectos, y las técnicas de programación lineal son herramientas poderosas para lograrlo. Estas técnicas permiten a los gerentes de proyectos asignar recursos limitados de manera eficiente para maximizar la producción o minimizar los costos. Por ejemplo, en un proyecto de construcción, un ingeniero de sistemas de información gerencial puede utilizar programación lineal para determinar la mejor manera de asignar mano de obra, maquinaria y materiales a diferentes tareas, asegurando que el proyecto se complete dentro del presupuesto y el plazo establecidos.
+
+Además, la programación lineal permite simular diferentes escenarios y evaluar el impacto de cambios en los recursos o en las restricciones del proyecto. Esto es especialmente útil en entornos dinámicos donde las condiciones pueden cambiar rápidamente. Por ejemplo, si un proveedor de materiales se retrasa, el gerente del proyecto puede utilizar un modelo de programación lineal para reprogramar las tareas y minimizar el impacto en el cronograma general. Al aplicar estas técnicas, las organizaciones pueden mejorar significativamente la eficiencia de sus proyectos y reducir costos, lo que se traduce en una mayor rentabilidad.
+
+**LABORATORIO**
+
+El laboratorio de optimización de recursos en proyectos se enfocará en aplicar técnicas de programación lineal para resolver problemas de asignación de recursos en un contexto empresarial. Los estudiantes trabajarán en un caso de estudio que simula un proyecto de desarrollo de software, donde deberán asignar recursos limitados (como tiempo de trabajo, presupuesto y personal) a diferentes tareas del proyecto. Utilizando Python y la biblioteca SciPy, los estudiantes aprenderán a formular el problema de optimización y a definir las restricciones y objetivos de su modelo.
+
+A lo largo del laboratorio, los estudiantes desarrollarán un modelo que maximice la eficiencia del proyecto, minimizando costos y cumpliendo con los plazos establecidos. También explorarán cómo los cambios en las restricciones del proyecto, como la reducción de presupuesto o la disponibilidad de personal, afectan la solución óptima. Al final del laboratorio, los estudiantes presentarán sus modelos y discutirán cómo sus hallazgos pueden aplicarse en situaciones del mundo real, proporcionando recomendaciones sobre la mejor manera de gestionar los recursos en futuros proyectos.
+
+### Modelado de escenarios económicos para la toma de decisiones estratégicas en la gestión empresarial
+
+**DESCRIPCIÓN**
+
+El modelado de escenarios económicos es una herramienta esencial para la toma de decisiones estratégicas en la gestión empresarial. Al simular diferentes condiciones económicas, las empresas pueden anticipar cómo cambios en factores como tasas de interés, inflación o políticas fiscales afectarán su desempeño. Por ejemplo, un ingeniero de sistemas de información gerencial puede desarrollar un modelo que simule el impacto de un aumento en las tasas de interés sobre la rentabilidad de un proyecto de inversión. Este tipo de análisis permite a las empresas prepararse mejor para posibles escenarios adversos y ajustar sus estrategias en consecuencia.
+
+Además, el modelado de escenarios facilita la identificación de oportunidades en un entorno económico cambiante. Al evaluar cómo diferentes variables pueden influir en el mercado, las empresas pueden identificar tendencias emergentes y adaptar sus estrategias para capitalizar estas oportunidades. Por ejemplo, si un análisis muestra que una recesión económica podría aumentar la demanda de productos de bajo costo, la empresa puede ajustar su línea de productos para satisfacer esta demanda. Este enfoque proactivo no solo mejora la resiliencia organizacional, sino que también posiciona a las empresas para un crecimiento sostenible a largo plazo en un entorno competitivo.
+
+**LABORATORIO**
+
+El laboratorio de modelado de escenarios económicos permitirá a los estudiantes simular diferentes condiciones económicas y su impacto en la rentabilidad de una empresa. Utilizando datos económicos reales, los estudiantes desarrollarán un modelo que evalúe cómo cambios en variables macroeconómicas, como tasas de interés o inflación, afectan las decisiones estratégicas de la empresa. A través de Jupyter Notebooks, los estudiantes aprenderán a implementar simulaciones y a utilizar técnicas de análisis de sensibilidad para evaluar el impacto de diferentes escenarios en el rendimiento empresarial.
+
+Durante el laboratorio, los estudiantes también explorarán cómo utilizar estos modelos para realizar proyecciones a largo plazo y para preparar la empresa ante posibles crisis económicas. Al finalizar, los estudiantes presentarán sus modelos y discutirán los resultados, proporcionando recomendaciones sobre cómo la empresa puede adaptarse a diferentes escenarios económicos. Este laboratorio no solo les enseñará a aplicar métodos numéricos en un contexto económico, sino que también les proporcionará habilidades valiosas para la toma de decisiones estratégicas en la gestión empresarial.
 
 ## Ingeniería de Sistemas y Computación
 
