@@ -30,6 +30,10 @@ El laboratorio de análisis de datos de ventas se centra en la recopilación, pr
 
 Además, los estudiantes realizarán un análisis predictivo utilizando técnicas de regresión para proyectar ventas futuras basadas en datos históricos. Este enfoque no solo les permitirá comprender cómo se comportan las ventas en diferentes contextos, sino que también les enseñará a comunicar sus hallazgos a través de informes claros y visuales. Al final del laboratorio, los estudiantes presentarán sus resultados y recomendaciones sobre cómo la empresa puede optimizar su estrategia de ventas y marketing, basándose en los patrones identificados en los datos analizados.
 
+- **L1 - Teoría del error**: Los estudiantes aprenderán a calcular y analizar el error en sus estimaciones de ventas, lo que les permitirá comprender la incertidumbre en los datos y su impacto en las decisiones empresariales.
+- **L4 - Interpolación Numérica**: Aplicarán técnicas de interpolación para estimar ventas en períodos no registrados y visualizar tendencias en los datos de ventas a lo largo del tiempo.
+- **L5 - Derivación Numérica**: Utilizarán la derivación numérica para calcular tasas de cambio en las ventas, ayudando a identificar momentos críticos en el comportamiento del consumidor.
+
 ### Optimización de recursos en proyectos mediante técnicas de programación lineal
 
 **DESCRIPCIÓN**
@@ -44,6 +48,10 @@ El laboratorio de optimización de recursos en proyectos se enfocará en aplicar
 
 A lo largo del laboratorio, los estudiantes desarrollarán un modelo que maximice la eficiencia del proyecto, minimizando costos y cumpliendo con los plazos establecidos. También explorarán cómo los cambios en las restricciones del proyecto, como la reducción de presupuesto o la disponibilidad de personal, afectan la solución óptima. Al final del laboratorio, los estudiantes presentarán sus modelos y discutirán cómo sus hallazgos pueden aplicarse en situaciones del mundo real, proporcionando recomendaciones sobre la mejor manera de gestionar los recursos en futuros proyectos.
 
+- **L2 - Sistemas de ecuaciones lineales**: Los estudiantes modelarán un proyecto real utilizando sistemas de ecuaciones lineales para optimizar la asignación de recursos limitados.
+- **L1 - Teoría del error**: Evaluarán la precisión de sus modelos de optimización, analizando el impacto del error en la toma de decisiones sobre la asignación de recursos.
+- **L3 - Redes neuronales**: Implementarán una red neuronal simple para predecir resultados de proyectos basados en diferentes configuraciones de recursos, permitiendo una optimización más dinámica.
+
 ### Modelado de escenarios económicos para la toma de decisiones estratégicas en la gestión empresarial
 
 **DESCRIPCIÓN**
@@ -57,6 +65,10 @@ Además, el modelado de escenarios facilita la identificación de oportunidades 
 El laboratorio de modelado de escenarios económicos permitirá a los estudiantes simular diferentes condiciones económicas y su impacto en la rentabilidad de una empresa. Utilizando datos económicos reales, los estudiantes desarrollarán un modelo que evalúe cómo cambios en variables macroeconómicas, como tasas de interés o inflación, afectan las decisiones estratégicas de la empresa. A través de Jupyter Notebooks, los estudiantes aprenderán a implementar simulaciones y a utilizar técnicas de análisis de sensibilidad para evaluar el impacto de diferentes escenarios en el rendimiento empresarial.
 
 Durante el laboratorio, los estudiantes también explorarán cómo utilizar estos modelos para realizar proyecciones a largo plazo y para preparar la empresa ante posibles crisis económicas. Al finalizar, los estudiantes presentarán sus modelos y discutirán los resultados, proporcionando recomendaciones sobre cómo la empresa puede adaptarse a diferentes escenarios económicos. Este laboratorio no solo les enseñará a aplicar métodos numéricos en un contexto económico, sino que también les proporcionará habilidades valiosas para la toma de decisiones estratégicas en la gestión empresarial.
+
+- **L1 - Teoría del error**: Aprenderán a evaluar la incertidumbre en sus modelos económicos y cómo esto afecta las decisiones estratégicas.
+- **L2 - Sistemas de ecuaciones lineales**: Utilizarán sistemas de ecuaciones para modelar diferentes escenarios económicos y evaluar sus impactos en la empresa.
+- **L3 - Redes neuronales**: Desarrollarán un modelo de red neuronal para predecir el impacto de cambios en políticas económicas sobre la rentabilidad de la empresa.
 
 ## Ingeniería de Sistemas y Computación
 
@@ -74,6 +86,10 @@ El laboratorio de simulación de redes se centra en la creación y análisis de 
 
 A medida que los estudiantes avanzan en el laboratorio, se les animará a realizar pruebas de estrés en sus redes simuladas, lo que les permitirá evaluar el rendimiento bajo condiciones de carga elevada. Esto incluye la implementación de diferentes protocolos de enrutamiento y la configuración de dispositivos como switches y routers. Al final del laboratorio, los estudiantes presentarán sus hallazgos y recomendaciones sobre cómo mejorar el rendimiento de la red, basándose en los datos recopilados durante la simulación. Este enfoque práctico no solo refuerza los conceptos teóricos, sino que también prepara a los estudiantes para enfrentar desafíos reales en el diseño y gestión de redes.
 
+- **L1 - Teoría del error**: Los estudiantes simularán el rendimiento de una red y analizarán los errores asociados con las mediciones de rendimiento, ayudando a identificar cuellos de botella.
+- **L2 - Sistemas de ecuaciones lineales**: Modelarán el tráfico de datos en la red utilizando sistemas de ecuaciones lineales para optimizar la asignación de recursos en la red.
+- **L4 - Interpolación Numérica**: Aplicarán técnicas de interpolación para analizar datos de tráfico y predecir patrones futuros en el uso de la red.
+
 ### Desarrollo de algoritmos para resolver problemas complejos en tiempo real
 
 **DESCRIPCIÓN**
@@ -88,6 +104,10 @@ En el laboratorio de desarrollo de algoritmos, los estudiantes se centrarán en 
 
 A lo largo del laboratorio, los estudiantes realizarán pruebas de rendimiento en sus algoritmos, analizando el tiempo de ejecución y la precisión de los resultados. Se les animará a experimentar con diferentes enfoques y a comparar la eficacia de sus algoritmos frente a otros métodos existentes. Al finalizar, los estudiantes documentarán su proceso, presentarán sus algoritmos y discutirán las aplicaciones prácticas de sus soluciones en entornos del mundo real, como la logística, la inteligencia artificial y la optimización de procesos industriales. Este laboratorio no solo les proporciona habilidades técnicas, sino que también fomenta el pensamiento crítico y la innovación en la resolución de problemas.
 
+- **L3 - Redes neuronales**: Los estudiantes implementarán un modelo de red neuronal para resolver un problema específico en tiempo real, como la clasificación de datos.
+- **L5 - Derivación Numérica**: Utilizarán derivación numérica para optimizar algoritmos en función de la tasa de cambio de los datos de entrada.
+- **L4 - Interpolación Numérica**: Aplicarán técnicas de interpolación para mejorar la precisión de sus algoritmos al trabajar con datos incompletos o ruidosos.
+
 ### Análisis de datos masivos para extraer información útil y patrones
 
 **DESCRIPCIÓN**
@@ -101,6 +121,10 @@ Además, la simulación de redes permite realizar experimentos en un entorno seg
 El laboratorio de análisis de datos masivos se enfocará en la utilización de técnicas de minería de datos y aprendizaje automático para extraer información valiosa de grandes conjuntos de datos. Los estudiantes trabajarán con un conjunto de datos real, como registros de transacciones de clientes o datos de redes sociales, y utilizarán herramientas como Pandas, Scikit-learn y Matplotlib para realizar análisis exploratorios y visualizaciones. El laboratorio comenzará con una introducción a los conceptos de big data, incluyendo la importancia de la limpieza y preparación de datos antes del análisis. Los estudiantes aprenderán a identificar patrones y tendencias en los datos, así como a aplicar técnicas de agrupamiento y clasificación.
 
 A medida que avanzan en el laboratorio, los estudiantes implementarán modelos de aprendizaje automático para predecir resultados basados en sus análisis. Por ejemplo, podrían desarrollar un modelo de clasificación para predecir la probabilidad de que un cliente realice una compra basada en su historial de navegación. Al final del laboratorio, los estudiantes presentarán sus resultados, discutiendo las implicaciones de sus hallazgos y cómo pueden aplicarse en contextos empresariales, como la segmentación de clientes y la personalización de marketing. Este laboratorio no solo les proporciona experiencia práctica en el análisis de datos, sino que también les prepara para enfrentar los desafíos de trabajar con big data en el futuro.
+
+- **L4 - Interpolación Numérica**: Los estudiantes trabajarán con grandes conjuntos de datos para aplicar técnicas de interpolación y análisis, identificando patrones significativos.
+- **L5 - Derivación Numérica**: Aprenderán a utilizar la derivación numérica para analizar tendencias en datos masivos, ayudando a extraer información útil.
+- **L1 - Teoría del error**: Evaluarán la incertidumbre en sus análisis de datos, aprendiendo a calcular errores y su impacto en la interpretación de los resultados.
 
 ## Ingeniería de Software
 
@@ -118,6 +142,10 @@ El laboratorio de desarrollo de software para simulaciones científicas se centr
 
 Durante el laboratorio, los estudiantes también aprenderán a implementar técnicas de análisis de datos para extraer información significativa de los resultados de sus simulaciones. Esto incluirá el uso de herramientas de visualización para interpretar los datos y presentar resultados de manera clara y comprensible. Al final del laboratorio, los estudiantes presentarán sus simulaciones y análisis, discutiendo cómo sus hallazgos pueden aplicarse en contextos reales, como la ingeniería, la física o la biología. Este enfoque práctico fomenta el pensamiento crítico y la innovación, preparando a los estudiantes para enfrentar desafíos en el desarrollo de software científico.
 
+- **L5 - Derivación Numérica**: Los estudiantes implementarán algoritmos que utilicen métodos de derivación numérica para simular fenómenos científicos.
+- **L4 - Interpolación Numérica**: Aplicarán técnicas de interpolación para analizar y visualizar datos obtenidos de las simulaciones.
+- **L1 - Teoría del error**: Evaluarán la precisión de sus simulaciones, analizando el error en los resultados y su impacto en la interpretación de los fenómenos modelados.
+
 ### Implementación de modelos de machine learning en aplicaciones reales
 
 **DESCRIPCIÓN**
@@ -132,6 +160,10 @@ En el laboratorio de implementación de modelos de machine learning, los estudia
 
 A lo largo del laboratorio, los estudiantes también explorarán la importancia de la validación cruzada y la optimización de hiperparámetros para mejorar el rendimiento de sus modelos. Al final del laboratorio, los estudiantes presentarán sus aplicaciones y discutirán los resultados obtenidos, así como las implicaciones de sus modelos en contextos prácticos, como la detección de fraudes en transacciones financieras o la personalización de recomendaciones en plataformas de comercio electrónico. Este enfoque práctico no solo les proporciona experiencia en el desarrollo de software de machine learning, sino que también les prepara para enfrentar los desafíos en la implementación de soluciones basadas en datos.
 
+- **L3 - Redes neuronales**: Los estudiantes implementarán un modelo de red neuronal para una aplicación de machine learning real, utilizando un conjunto de datos para entrenar y evaluar su modelo.
+- **L2 - Sistemas de ecuaciones lineales**: Utilizarán sistemas de ecuaciones lineales para optimizar el rendimiento de sus modelos de machine learning.
+- **L5 - Derivación Numérica**: Aprenderán a utilizar derivación numérica para ajustar los parámetros de sus modelos y mejorar su precisión.
+
 ### Creación de herramientas de visualización de datos para facilitar la toma de decisiones
 
 **DESCRIPCIÓN**
@@ -145,6 +177,10 @@ Además, las herramientas de visualización de datos pueden integrarse con anál
 El laboratorio de creación de herramientas de visualización de datos se enfocará en el desarrollo de aplicaciones que transformen datos complejos en visualizaciones interactivas y comprensibles. Los estudiantes utilizarán bibliotecas de Python como Matplotlib, Seaborn y Plotly para crear gráficos y dashboards que faciliten la interpretación de datos. Por ejemplo, los estudiantes podrían trabajar con un conjunto de datos de ventas para crear visualizaciones que muestren tendencias a lo largo del tiempo, comparaciones entre diferentes productos o análisis de segmentación de clientes. Este laboratorio les permitirá comprender cómo las visualizaciones pueden influir en la toma de decisiones empresariales y en la comunicación de resultados.
 
 Además, los estudiantes aprenderán a integrar sus visualizaciones en aplicaciones web utilizando frameworks como Dash o Flask, lo que les permitirá crear dashboards interactivos que los usuarios puedan explorar. Al final del laboratorio, los estudiantes presentarán sus herramientas de visualización y discutirán cómo estas pueden ser utilizadas por las empresas para mejorar la toma de decisiones estratégicas. Este enfoque práctico no solo les proporciona habilidades técnicas en el desarrollo de software de visualización, sino que también les ayuda a comprender la importancia de la comunicación efectiva de datos en el contexto empresarial.
+
+- **L4 - Interpolación Numérica**: Los estudiantes desarrollarán herramientas de visualización que utilicen técnicas de interpolación para presentar datos de manera clara y comprensible.
+- **L1 - Teoría del error**: Evaluarán la incertidumbre en sus visualizaciones, aprendiendo a calcular errores y su impacto en la comunicación de datos.
+- **L5 - Derivación Numérica**: Utilizarán derivación numérica para analizar tasas de cambio en los datos y mejorar la precisión de sus visualizaciones.
 
 ## Ingeniería Industrial
 
@@ -162,6 +198,10 @@ El laboratorio de optimización de procesos de producción se centrará en la id
 
 A medida que los estudiantes avanzan en el laboratorio, se les animará a implementar tecnologías avanzadas, como sistemas de gestión de la producción y herramientas de automatización, para mejorar la eficiencia. Por ejemplo, podrán simular la integración de un sistema ERP que optimice la planificación y programación de la producción. Al final del laboratorio, los estudiantes presentarán sus hallazgos y recomendaciones sobre cómo mejorar la eficiencia de los procesos de producción, basándose en datos recopilados durante la simulación. Este enfoque práctico no solo refuerza los conceptos teóricos, sino que también proporciona a los estudiantes habilidades valiosas para aplicar en el mundo real.
 
+- **L2 - Sistemas de ecuaciones lineales**: Los estudiantes modelarán un proceso de producción utilizando sistemas de ecuaciones lineales para optimizar la asignación de recursos.
+- **L3 - Redes neuronales**: Implementarán una red neuronal para predecir resultados de producción basados en diferentes configuraciones de recursos.
+- **L5 - Derivación Numérica**: Utilizarán derivación numérica para calcular tasas de cambio en la producción, ayudando a identificar momentos críticos en el proceso.
+
 ### Análisis de la cadena de suministro para minimizar costos y tiempos de entrega
 
 **DESCRIPCIÓN**
@@ -176,6 +216,10 @@ En el laboratorio de análisis de la cadena de suministro, los estudiantes se en
 
 A lo largo del laboratorio, los estudiantes utilizarán herramientas de software para simular diferentes escenarios de la cadena de suministro, evaluando el impacto de variables como la demanda del cliente, los tiempos de entrega y los costos de los proveedores. También aprenderán a implementar técnicas de análisis de datos para prever la demanda y ajustar sus estrategias en consecuencia. Al final del laboratorio, los estudiantes presentarán sus análisis y recomendaciones sobre cómo optimizar la cadena de suministro, destacando la importancia de una gestión eficiente en la reducción de costos y la mejora de la satisfacción del cliente.
 
+- **L1 - Teoría del error**: Evaluarán la incertidumbre en los datos de la cadena de suministro, aprendiendo a calcular errores y su impacto en la gestión logística.
+- **L4 - Interpolación Numérica**: Aplicarán técnicas de interpolación para analizar datos de la cadena de suministro y predecir tiempos de entrega.
+- **L2 - Sistemas de ecuaciones lineales**: Utilizarán sistemas de ecuaciones para modelar la cadena de suministro y optimizar costos y tiempos de entrega.
+
 ### Evaluación del impacto de políticas económicas en la producción industrial
 
 **DESCRIPCIÓN**
@@ -189,6 +233,10 @@ Además, la evaluación de políticas económicas también permite a las empresa
 El laboratorio de evaluación del impacto de políticas económicas se centrará en analizar cómo diferentes políticas gubernamentales afectan la producción industrial. Los estudiantes utilizarán modelos económicos y herramientas de simulación para evaluar el impacto de variables como cambios en las tasas impositivas, regulaciones ambientales y políticas comerciales en la rentabilidad de una empresa. A través de este laboratorio, los estudiantes aprenderán a construir modelos que simulen diferentes escenarios económicos, lo que les permitirá anticipar cómo las decisiones políticas pueden influir en las operaciones de producción.
 
 Durante el laboratorio, los estudiantes aplicarán técnicas de análisis de datos para evaluar el impacto de políticas económicas en la producción y la competitividad de la industria. Utilizando software de simulación, podrán modelar cómo cambios en las políticas fiscales o comerciales afectan los costos de producción y la demanda del mercado. Al final del laboratorio, los estudiantes presentarán sus hallazgos y discutirán las implicaciones de sus análisis, proporcionando recomendaciones sobre cómo las empresas pueden adaptarse a un entorno económico cambiante. Este enfoque práctico no solo les proporciona habilidades técnicas en análisis económico, sino que también les ayuda a comprender la importancia de la interacción entre la política y la producción industrial.
+
+- **L3 - Redes neuronales**: Desarrollarán un modelo de red neuronal que evalúe el impacto de diferentes políticas económicas en la producción industrial.
+- **L1 - Teoría del error**: Evaluarán la incertidumbre en sus modelos económicos, analizando el impacto del error en la interpretación de los resultados.
+- **L5 - Derivación Numérica**: Utilizarán derivación numérica para analizar tasas de cambio en la producción en respuesta a cambios en políticas económicas.
 
 ---
 
