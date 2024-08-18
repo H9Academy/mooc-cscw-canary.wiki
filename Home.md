@@ -11,10 +11,10 @@ Además, se abordarán los métodos numéricos, que son técnicas matemáticas u
 
 Este Wiki está organizado en secciones que abarcan los siguientes temas:
 
-- Git: Una introducción al sistema de control de versiones que permite a los desarrolladores colaborar en proyectos de forma eficiente.
-- GitHub: Una guía sobre cómo utilizar esta plataforma para gestionar repositorios y facilitar la colaboración en equipo.
-- Metodologías Ágiles: Un análisis de los principios y prácticas de Agile y Scrum, y cómo estas pueden aplicarse en proyectos de desarrollo de software.
-- Métodos Numéricos: Una exploración de técnicas numéricas y su aplicación en la resolución de problemas prácticos, incluyendo ejemplos y ejercicios.
+- **Git**: Una introducción al sistema de control de versiones que permite a los desarrolladores colaborar en proyectos de forma eficiente.
+- **GitHub**: Una guía sobre cómo utilizar esta plataforma para gestionar repositorios y facilitar la colaboración en equipo.
+- **Metodologías Ágiles**: Un análisis de los principios y prácticas de Agile y **Scrum**, y cómo estas pueden aplicarse en proyectos de desarrollo de software.
+- **Métodos Numéricos**: Una exploración de técnicas numéricas y su aplicación en la resolución de problemas prácticos, incluyendo ejemplos y ejercicios.
 
 ## Contribuciones
 
