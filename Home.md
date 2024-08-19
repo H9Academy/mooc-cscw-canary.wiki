@@ -7,15 +7,6 @@ El curso tiene como objetivo principal proporcionar a los estudiantes una compre
 
 Además, se abordarán los métodos numéricos, que son técnicas matemáticas utilizadas para resolver problemas que no tienen soluciones analíticas. Estos métodos son esenciales en diversas áreas, como la ingeniería, la física y la economía, y su integración con las metodologías ágiles permitirá a los estudiantes aplicar enfoques colaborativos para resolver problemas complejos.
 
-## Estructura del Wiki
-
-Este Wiki está organizado en secciones que abarcan los siguientes temas:
-
-- **Git**: Una introducción al sistema de control de versiones que permite a los desarrolladores colaborar en proyectos de forma eficiente.
-- **GitHub**: Una guía sobre cómo utilizar esta plataforma para gestionar repositorios y facilitar la colaboración en equipo.
-- **Metodologías Ágiles**: Un análisis de los principios y prácticas de Agile y **Scrum**, y cómo estas pueden aplicarse en proyectos de desarrollo de software.
-- **Métodos Numéricos**: Una exploración de técnicas numéricas y su aplicación en la resolución de problemas prácticos, incluyendo ejemplos y ejercicios.
-
 ## Contribuciones
 
 Invitamos a todos los estudiantes a contribuir a este Wiki. Pueden agregar recursos, compartir experiencias y documentar sus aprendizajes. La colaboración es clave para el éxito de este curso, y su participación enriquecerá la experiencia de aprendizaje para todos.
@@ -26,16 +17,16 @@ Esperamos que este Wiki se convierta en una herramienta valiosa para su desarrol
 ### Cálculo Diferencial
 ### Cálculo Integral
 ### Cálculo Multivariable
-### Git
-### GitHub
-### Jupyter Notebooks
-### Linux
+### [Git](https://github.com/hackatomik/mooc-cscw-canary/wiki/Git)
+### [GitHub](https://github.com/hackatomik/mooc-cscw-canary/wiki/GitHub)
+### [Jupyter Notebooks](https://github.com/hackatomik/mooc-cscw-canary/wiki/Jupyter-Notebooks)
+### [Linux](https://github.com/hackatomik/mooc-cscw-canary/wiki/Linux)
 ### LLM
 ### Matemática Discreta
 ### Matemáticas
-### `NumMethx64`
-### Python
+### [`NumMethx64`](https://github.com/hackatomik/mooc-cscw-canary/wiki/NumMethx64)
+### [Python](https://github.com/hackatomik/mooc-cscw-canary/wiki/Python)
 ### Scrum
-### `SISCOx256`
+### [`SISCOx256`](https://github.com/hackatomik/mooc-cscw-canary/wiki/SISCOx256)
 ### `TICx50`
-### Álgebra Linear
+### [Álgebra Linear](https://github.com/hackatomik/mooc-cscw-canary/wiki/%C3%81lgebra-Linear)
