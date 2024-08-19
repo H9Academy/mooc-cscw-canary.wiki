@@ -1,14 +1,14 @@
-# Currículum del Curso de Álgebra Lineal
+# Currículum del Curso de Álgebra de Vectores y Matrices
 
 [Fundación Ayudinga](https://ayudinga.org)
 
 **Elaborado por**: Johel H. Batista C.
 
-agosto 2024
+**Última revisión**: sábado 18 de agosto de 2024
 
-## Módulo #1: Introducción al Álgebra Lineal
+## Módulo #1: Introducción al Álgebra de Vectores y Matrices
 
-### 1.1 Definición y Motivación del Álgebra Lineal 
+### 1.1 Definición del Álgebra de Vectores y Matrices
 #### a. Concepto de espacio vectorial 
 #### b. Relevancia en ciencias e ingeniería 
 
