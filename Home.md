@@ -31,4 +31,4 @@ Esperamos que este Wiki se convierta en una herramienta valiosa para su desarrol
 ### Scrum
 ### [`SISCOx256`](https://github.com/hackatomik/mooc-cscw-canary/wiki/SISCOx256)
 ### `TICx50`
-### [Álgebra Linear](https://github.com/hackatomik/mooc-cscw-canary/wiki/%C3%81lgebra-Linear)
+### [Álgebra de Vectores y Matrices](https://github.com/hackatomik/mooc-cscw-canary/wiki/%C3%81lgebra-de-Vectores-y-Matrices)
